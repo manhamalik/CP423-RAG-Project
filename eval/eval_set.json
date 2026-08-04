@@ -1,0 +1,138 @@
+[
+  {
+    "id": "q01",
+    "type": "factoid",
+    "question": "What is the minimum cumulative GPA required to declare a minor at Laurier?",
+    "reference_answer": "A minimum cumulative GPA of 4.5 is required for a minor (or a higher GPA if a specific minor/option requires it).",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_progression_requirements::chunk5"
+    ]
+  },
+  {
+    "id": "q02",
+    "type": "factoid",
+    "question": "How many grade points is a B+ worth, and what percentage range does it correspond to?",
+    "reference_answer": "A B+ is worth 9 grade points and corresponds to 77-79%.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_grades::chunk0",
+      "wlu_ug_cal_2025_2026_grades::chunk1"
+    ]
+  },
+  {
+    "id": "q03",
+    "type": "factoid",
+    "question": "After Step 1 (the instructor) of a final grade appeal concludes, how many business days does a student have to file a Step 2 appeal with the department chair?",
+    "reference_answer": "The student must file the Step 2 appeal with the chair no later than 10 business days after the conclusion of Step 1.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_grades::chunk3"
+    ]
+  },
+  {
+    "id": "q04",
+    "type": "factoid",
+    "question": "What minimum GPA must an undergraduate student achieve to be eligible for the Dean's Honour Roll, and over what period is it assessed?",
+    "reference_answer": "A minimum overall GPA of 10 (A-) in all courses taken from September 1 to August 31.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_grades::chunk5"
+    ]
+  },
+  {
+    "id": "q05",
+    "type": "factoid",
+    "question": "According to the Student Regulations policy, what are the two acceptable ways a student can obtain a valid medical excuse slip?",
+    "reference_answer": "The student must be examined either by a member of WLU Health Services at the time of illness, or by a qualified off-campus physician at the time of illness who is informed of the reason for the request.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_student_regulations::chunk1",
+      "wlu_ug_cal_2025_2026_student_regulations::chunk2"
+    ]
+  },
+  {
+    "id": "q06",
+    "type": "factoid",
+    "question": "What GPA range keeps a General BA/BSc degree student on academic probation rather than requiring them to withdraw?",
+    "reference_answer": "A cumulative GPA between 2.00 (D) and 3.99 places the student on academic probation instead of requiring withdrawal.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+    ]
+  },
+  {
+    "id": "q07",
+    "type": "factoid",
+    "question": "For an Honours Degree with a single major, how many total credits (or equivalent) must a student complete at Wilfrid Laurier University, and how many of those must be senior credits in the honours program?",
+    "reference_answer": "A minimum of 10.0 credits (or equivalent) at Wilfrid Laurier University overall, including at least 5.0 senior credits in the honours program.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_residence_requirements::chunk0"
+    ]
+  },
+  {
+    "id": "q08",
+    "type": "factoid",
+    "question": "What minimum GPA must a student have, in both the senior courses of the honours program and cumulatively, to qualify for an Alumni Gold Medal?",
+    "reference_answer": "A minimum GPA of 10.00 (A-) in the senior courses of the honours program, and a minimum cumulative GPA of 10.00 (A-).",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_medals::chunk0"
+    ]
+  },
+  {
+    "id": "q09",
+    "type": "factoid",
+    "question": "In the Faculty of Science, what minimum overall GPA (and what minimum GPA in mandatory junior foundation courses) does an honours BA/BSc student normally need to progress from Year 1 to Year 2?",
+    "reference_answer": "A minimum GPA of 4.00 (C-) overall, and completion of all mandatory junior foundation courses with a minimum GPA of 5.0 (C).",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_science_honours_regulations::chunk0"
+    ]
+  },
+  {
+    "id": "q10",
+    "type": "multi_hop",
+    "question": "Combining the Principal Rules and Progression Requirements policies: what regulation applies to a student re-entering their program after 18+ consecutive months away, and separately, at what cumulative GPA does a General BA/BSc student become required to withdraw?",
+    "reference_answer": "Under the Principal Rules, a student re-entering after 18+ consecutive months away is governed by the academic regulations in effect at the time of re-entry. Separately, under Progression Requirements, a General BA/BSc student whose cumulative GPA is less than 2.00 must withdraw from the university.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+      "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+    ]
+  },
+  {
+    "id": "q11",
+    "type": "multi_hop",
+    "question": "What GPA does a student need to complete a minor (per Progression Requirements), and separately, what is the minimum number of credits -- and how many of those must be earned at Laurier -- required for a minor (per Residence Requirements)?",
+    "reference_answer": "Per Progression Requirements, a minimum cumulative GPA of 4.5 is required for a minor. Per Residence Requirements, a minor requires a minimum of 3.0 credits, with at least 2.0 senior credits and at least 2.0 credits obtained at Wilfrid Laurier University.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_progression_requirements::chunk5",
+      "wlu_ug_cal_2025_2026_residence_requirements::chunk0"
+    ]
+  },
+  {
+    "id": "q12",
+    "type": "multi_hop",
+    "question": "Combining the Faculty Petitions and Senate Student Appeals Committee (SAC) procedures: within how many working days must a Faculty Petitions Committee normally communicate its decision to a student, and on what two grounds will the Senate SAC permit an appeal of a petitions committee decision?",
+    "reference_answer": "A Faculty Petitions Committee decision will normally be communicated within thirty (30) working days of the petition submission. The Senate SAC will permit an appeal only on the grounds of (a) new evidence not available or provided to the committee through no fault of the student, or (b) evidence of a serious procedural error in the handling of the petition which was prejudicial to the student.",
+    "gold_chunk_ids": [
+      "wlu_ug_cal_2025_2026_faculty_petitions::chunk1",
+      "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk1"
+    ]
+  },
+  {
+    "id": "q13",
+    "type": "unanswerable",
+    "question": "What is the per-credit domestic tuition fee for the Bachelor of Business Administration program in the 2025/2026 academic year at Laurier?",
+    "reference_answer": "I don't know / not covered by this corpus.",
+    "gold_chunk_ids": []
+  },
+  {
+    "id": "q14",
+    "type": "unanswerable",
+    "question": "Who is the current Dean of the Faculty of Music at Wilfrid Laurier University?",
+    "reference_answer": "I don't know / not covered by this corpus.",
+    "gold_chunk_ids": []
+  },
+  {
+    "id": "q15",
+    "type": "factoid",
+    "question": "What are the application deadlines for full-time and part-time OSAP at Laurier?",
+    "reference_answer": "Full-time OSAP applications and supporting documents are due 60 days before the study period end date, while part-time OSAP applications and supporting documents are due 40 days before the study period end date.",
+    "gold_chunk_ids": [
+      "wlu_section_s1157_ss4591_sp3846_y92::chunk0"
+    ]
+  }
+]

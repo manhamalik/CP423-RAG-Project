@@ -1,0 +1,52 @@
+[
+  {
+    "id": "d01",
+    "question": "At Wilfrid Laurier University, what is the minimum cumulative GPA required to declare a minor?",
+    "reference_answer": "4.5"
+  },
+  {
+    "id": "d02",
+    "question": "At Wilfrid Laurier University, how many grade points is a B+ worth on the undergraduate letter-grade scale?",
+    "reference_answer": "9"
+  },
+  {
+    "id": "d03",
+    "question": "At Wilfrid Laurier University, how many business days does a student have to file a Step 2 grade appeal with the department chair after Step 1 concludes?",
+    "reference_answer": "10 business days"
+  },
+  {
+    "id": "d04",
+    "question": "At Wilfrid Laurier University, what minimum GPA is required for the Dean's Honour Roll?",
+    "reference_answer": "10 (A-)"
+  },
+  {
+    "id": "d05",
+    "question": "At Wilfrid Laurier University, what GPA range places a General BA/BSc student on academic probation?",
+    "reference_answer": "Between 2.00 (D) and 3.99"
+  },
+  {
+    "id": "d06",
+    "question": "At Wilfrid Laurier University, how many total credits at Laurier (and how many senior credits in the honours program) are required for an Honours Degree with a single major, under the Residence Requirements policy?",
+    "reference_answer": "10.0 credits total, including at least 5.0 senior credits in the honours program"
+  },
+  {
+    "id": "d07",
+    "question": "At Wilfrid Laurier University, if a student is not registered in any course for 18 or more consecutive months, which set of academic regulations applies when they return?",
+    "reference_answer": "The regulations in effect at the time of re-entry to the program"
+  },
+  {
+    "id": "d08",
+    "question": "At Wilfrid Laurier University, within how many working days must a Faculty Petitions Committee normally communicate its decision to a student?",
+    "reference_answer": "30 working days"
+  },
+  {
+    "id": "d09",
+    "question": "At Wilfrid Laurier University, what GPA is needed for a General BA/BSc student to progress and graduate without being on academic probation?",
+    "reference_answer": "4.00"
+  },
+  {
+    "id": "d10",
+    "question": "At Wilfrid Laurier University, in the Faculty of Science, what minimum GPA in mandatory junior foundation courses is needed to progress from Year 1 to Year 2 of an honours program?",
+    "reference_answer": "5.0 (C)"
+  }
+]

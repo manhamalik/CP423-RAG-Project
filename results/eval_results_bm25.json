@@ -1,0 +1,1030 @@
+{
+  "summary": {
+    "retriever": "bm25",
+    "retriever_backend": "bm25_okapi",
+    "retriever_model_name": "BM25Okapi (rank_bm25) -- classical, no pretrained weights",
+    "is_real_pretrained_dense_model": null,
+    "llm_backend": "ollama",
+    "is_real_llm": true,
+    "num_source_documents": 506,
+    "top_k": 5,
+    "num_questions": 15,
+    "num_answerable": 13,
+    "num_unanswerable": 2,
+    "num_multi_hop": 3,
+    "recall_at_k": 0.9230769230769231,
+    "hit_rate_at_k": 0.9230769230769231,
+    "multi_hop_all_evidence_recall_at_k": 0.6666666666666666,
+    "mrr": 0.6987179487179488,
+    "precision_at_k": 0.24615384615384617,
+    "idk_accuracy_unanswerable": 1.0,
+    "idk_false_positive_rate_answerable": 0.07692307692307693,
+    "citation_validity": 1.0,
+    "avg_token_f1_vs_reference": 0.4905063040574742,
+    "PROVISIONAL_RESULT_WARNING": null,
+    "human_correct_accuracy": 0.8666666666666667,
+    "human_supported_accuracy": 0.9333333333333333,
+    "human_correct_answerable_accuracy": 0.8461538461538461,
+    "human_supported_answerable_accuracy": 0.9230769230769231,
+    "human_correct_unanswerable_accuracy": 1.0,
+    "human_supported_unanswerable_accuracy": 1.0,
+    "full_citation_presence_answerable": 0.7692307692307693,
+    "human_evaluation_criteria": "human_correct=True when the response substantively answers the question without a material error or contradiction. human_supported=True when its substantive factual claims are supported by the retrieved passages. Citation-format compliance is tracked separately.",
+    "evaluation_set_correction": "q15 was reclassified from unanswerable to factoid because the final 506-document corpus explicitly contains the OSAP deadline policy."
+  },
+  "per_question": [
+    {
+      "id": "q01",
+      "question": "What is the minimum cumulative GPA required to declare a minor at Laurier?",
+      "type": "factoid",
+      "reference_answer": "A minimum cumulative GPA of 4.5 is required for a minor (or a higher GPA if a specific minor/option requires it).",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk5"
+      ],
+      "system_answer": "To declare a minor at Laurier, a student must have a minimum cumulative GPA of 4.5 ([wlu_section_s1151_ss4558_y92::chunk1]).",
+      "retrieved_chunk_ids": [
+        "wlu_section_s1151_ss4558_y92::chunk1",
+        "wlu_section_s1165_ss4620_y92::chunk1",
+        "wlu_section_s1153_ss4573_y92::chunk1",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk5",
+        "wlu_section_s1164_ss4618_y92::chunk9"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_section_s1151_ss4558_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4558&y=92",
+          "text": "Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline . Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation (March-April)"
+        },
+        {
+          "chunk_id": "wlu_section_s1165_ss4620_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1165&ss=4620&y=92",
+          "text": "Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation"
+        },
+        {
+          "chunk_id": "wlu_section_s1153_ss4573_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1153&ss=4573&y=92",
+          "text": "Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk5",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "2.00 on a minimum of 4.0 attempted credits must withdraw. Concentration or Specialization in a Major A concentration (or specialization) is a structured plan of study within a major requiring a minimum of 1.5 credits, typically included within the credits for the major. Only one concentration is allowed for students in the Bachelor of Business Administration program. The concentration/specialization appears on the official transcript. Minor/Option Requirements Minors require a minimum of 3.0 credits, with 2.0 or more senior credits required. Options require a minimum of 4.0 credits, with 2.0 or more senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. A minor/option must be adjunct to the major; no student may declare a major and a minor in the same discipline. A maximum of two minors/options is allowed. A minimum cumulative GPA of 4.5 is required for a minor (or a higher GPA if specified by that minor/option). Minors/options are not available to students in undesignated General BA and General BSc programs. Majors, specializations, concentrations, and minors are all printed on the official transcript, but only majors are printed on the degree parchment. Admission to Limited Enrolment Honours Programs: Arts & Science Where student"
+        },
+        {
+          "chunk_id": "wlu_section_s1164_ss4618_y92::chunk9",
+          "title": "Academic Regulations For All Honours Programs",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1164&ss=4618&y=92",
+          "text": "they are specializing. A 400 level seminar cannot be repeated. Interdepartmental Programs The co-ordinator of an interdepartmental program must authorize the student's program in writing. Permission to take individual courses is granted by the department or the co-ordinating committee offering the courses. Double Counting Students are permitted to double-count courses for more than one program in which the same course is a required course or an elective. Top Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major; no student may declare a major and a minor in the same discipline. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_section_s1151_ss4558_y92::chunk1"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.25,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.43478260869565216,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported."
+    },
+    {
+      "id": "q02",
+      "question": "How many grade points is a B+ worth, and what percentage range does it correspond to?",
+      "type": "factoid",
+      "reference_answer": "A B+ is worth 9 grade points and corresponds to 77-79%.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk0",
+        "wlu_ug_cal_2025_2026_grades::chunk1"
+      ],
+      "system_answer": "To determine the grade points for a B+ and its corresponding percentage range, we need to refer to the provided chart in [wlu_ug_cal_2025_2026_grades::chunk0].\n\nAccording to this chart, a B+ corresponds to 9 grade points. The percentage range for a B+ is given as 77-79.\n\nTherefore, a B+ is worth 9 grade points and corresponds to the percentage range of 77-79.",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk1",
+        "wlu_section_s1161_ss4616_sp3859_y92::chunk1",
+        "wlu_section_s1167_ss4631_y92::chunk2",
+        "wlu_ug_cal_2025_2026_grades::chunk0",
+        "wlu_ug_cal_2025_2026_examinations::chunk2"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk1",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "A=11 (85-89), A-=10 (80-84), B+=9 (77-79), B=8 (73-76), B-=7 (70-72), C+=6 (67-69), C=5 (63-66), C-=4 (60-62), D+=3 (57-59), D=2 (53-56), D-=1 (50-52), F=0 (0-49). XF and DR also carry 0 grade points; XF indicates a final exam or assessment was not written and the course was failed, while DR (dropped-failure) is assigned when a course is dropped after the deadline to drop without academic penalty but before the exam period begins. GNR means grade not reported, and UR means the grade is under review. Term Grade Percentage Prior to Withdrawal Deadline Normally, first and second year undergraduate courses are structured so that at least 15 percent of the final grade is assigned and communicated before the final course withdrawal date. Calculation of Course Grade: Final Examination Not Written The final course grade for a student who does not write a final examination (or a deferred examination) for a course in which an examination is required shall be calculated by assigning 0 to the final examination. It should be noted that an instructor may require a student to take the final examination in order to qualify for obtaining a passing grade in the course. Calculation of Grade Point Average: Repeated Course"
+        },
+        {
+          "chunk_id": "wlu_section_s1161_ss4616_sp3859_y92::chunk1",
+          "title": "Academic Standards",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1161&sp=3859&ss=4616&y=92",
+          "text": "placements. Each practicum placement must be completed as a full-time, continuous teaching block in order to achieve a Pass grade. Normally all assignments for each course must be submitted in order to attain a passing grade for the course. Specific course requirements are delineated in the course syllabi. 6.2 Grade equivalency chart from calendar and syllabi The Faculty of Education grading system follows that of the University (refer to University Undergraduate Regulations, Academic Regulations, Grades ). However, most courses in the Faculty of Education use rubrics to assess coursework. The following chart reflects the grade conversion of rubric levels and percentages: Percentage Mark Rubric Level Equivalent Grade Grade Points 90-100 4+ A+ 12 85-90 4 A 11 80-84 4- A- 10 77-79 3+ B+ 9 73-76 3 B 8 70-72 3- B- 7 67-69 2+ C+ 6 63-66 2 C 5 60-62 2- C- 4 57-59 1+ D+ 3 53-56 1 D 2 50-52 1- D- 1 0-49 Below level 1 F 0 6.3 Language proficiency All students must demonstrate the ability to write proficiently in the language of instruction. Work which shows a lack of proficiency in the language of instruction is unacceptable for academic credit, and will either"
+        },
+        {
+          "chunk_id": "wlu_section_s1167_ss4631_y92::chunk2",
+          "title": "Course Description Definitions",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1167&ss=4631&y=92",
+          "text": "used following the course number: Credit Weight Symbol One and a half credits (1.5)  One credit (1.0) * Quarter-credit (0.25) º (0.5 credits do not have a symbol appended.) Half (0.5-credit) courses are indicated simply by the course number consisting of the discipline code and a three-digit number. This system of notation represents a change from that used in all calendars prior to the 1993-1994 version, in which the symbol * was used to identify 0.5-credit courses. For example, a student who earned an A in a 1.0 credit course would be given an 11, a C- in a 0.5 credit course would be given a 2 (4 points/2) and a B+ in a 0.25 credit course would be given a 2.25 (9 points/4). To calculate the GPA, all grade points are added together and divided by the total weight of the credits. In this case the GPA would be 8.71 (15.25 grade points divided by 1.75 credits). Where letter grades are derived from percentages, conversion follows this chart unless the instructor announces otherwise, in writing, at the start of a course. Discipline Codes: LORIS Code LORIS and Transcript Code Discipline Faculty LORIS Code LORIS and Transcript Code Discipline"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk0",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "Grades Access to Grades Students may review their grades and progression decisions at any time via Laurier's Online Registration and Information System (LORIS) on the university website. Grading System A student's progress within a program will be evaluated on the basis of the cumulative grade point average (GPA) for all graded courses on the Laurier undergraduate academic record. For purposes of calculation, the grade point (GP) earned in a 0.5 credit will be given half the weight of that earned in a 1.0 credit. Likewise the GP earned in a 0.25 credit will be given a quarter of the weight of that earned in a 1.0 credit. For example, a student with an A (11.0) in a 1.0 credit, a C- (2.0) in a 0.5 credit and a B+ (2.25) in a 0.25 credit will receive a GPA of 8.71 (15.25 grade points divided by 1.75 credits). Letter grades and their grade point equivalents are as follows: A+ =12 (90-100), A=11 (85-89), A-=10 (80-84), B+=9 (77-79), B=8 (73-76), B-=7 (70-72), C+=6 (67-69), C=5 (63-66), C-=4 (60-62), D+=3 (57-59), D=2 (53-56), D-=1 (50-52), F=0 (0-49). XF and DR also carry 0 grade points; XF indicates a final exam or assessment was"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_examinations::chunk2",
+          "title": "Examinations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3827&ss=4581&y=92",
+          "text": "percent of the total marks available in the course may be administered during the last week of classes; (3) In a course or section that does not have a final examination scheduled in the examination period, no tests or examinations may be administered during the last week of classes, excepting only small quizzes and the like, worth no more than 10 percent. Deferred Examination Policy Final examinations for any course cannot be deferred more than twice. Students may receive a maximum of five exam deferrals during the completion of their degree. If for reasons of illness or an unavoidable conflict a student cannot write a final exam as scheduled, the student may apply to the instructor for an alternative time or for aegrotat standing, or may appeal to the petitions committee in the academic unit in which the course is offered. If the student does not write the examination, an examination grade of 0 will be assigned. Special Examinations A special examination is any examination, granted by the petitions committee, other than a final or deferred examination. Application for consideration must be made to the registrar within 30 days of the date of the release of final examination results. The"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk0"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": 1,
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.3,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported."
+    },
+    {
+      "id": "q03",
+      "question": "After Step 1 (the instructor) of a final grade appeal concludes, how many business days does a student have to file a Step 2 appeal with the department chair?",
+      "type": "factoid",
+      "reference_answer": "The student must file the Step 2 appeal with the chair no later than 10 business days after the conclusion of Step 1.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk3"
+      ],
+      "system_answer": "According to [wlu_ug_cal_2025_2026_grades::chunk3], a student has 10 business days after the conclusion of Step 1 (the instructor) to file a Step 2 appeal with the department chair.",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk3",
+        "wlu_ug_cal_2025_2026_grades::chunk4",
+        "wlu_ug_cal_2025_2026_grades::chunk2",
+        "wlu_ug_cal_2025_2026_grades::chunk5",
+        "wlu_ug_cal_2025_2026_examinations::chunk2"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk3",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "denied. A student may submit only one grade appeal per course section. There are four sequential steps a student may take: Step 1: Instructor. Students who believe the final grade received does not reflect their academic performance should consult with the course instructor, who may review course components including the final examination. A request may be submitted as soon as the final grade is posted to LORIS but must be submitted no later than 10 business days after the start of the immediately following term or 10 business days after the grade is posted, whichever is later. Step 2: Chair. If the instructor is unavailable (allow 5 business days for a response) or the student remains dissatisfied, the student may request a final grade appeal to the chair of the department offering the course, filed no later than 10 business days after the conclusion of Step 1. Only coursework that can be objectively re-evaluated is eligible (this excludes presentations, performances, participation marks, and peer evaluations). The chair will identify a faculty member in the same department with disciplinary expertise to review the student's work, and will notify the student of the outcome in writing within 20 business days of receiving"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk4",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "participation marks, and peer evaluations). The chair will identify a faculty member in the same department with disciplinary expertise to review the student's work, and will notify the student of the outcome in writing within 20 business days of receiving the request. The chair's decision cannot be reconsidered at Step 2. Step 3: Petitions Committee. The student may submit a petition to the faculty offering the course no later than 10 business days after receiving the chair's decision. A grade appeal fee will be applied to the student's account if the faculty petitions committee denies the petition. Step 4: Senate Student Appeals Committee. If a student wishes to appeal the decision of the Faculty Petitions Committee, they must submit their appeal within 10 business days of receiving that decision. If the Senate Student Appeals Committee rules in the student's favor, the grade appeal fee applied by the Petitions Committee will be refunded; if the appeal is denied, an additional grade appeal fee will be applied. Grade Submission Undergraduate course final grades must be submitted no later than the end of the first business day which falls at least 7 calendar days after the writing of the final examination. Where no"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk2",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "0 to the final examination. It should be noted that an instructor may require a student to take the final examination in order to qualify for obtaining a passing grade in the course. Calculation of Grade Point Average: Repeated Course When a course is repeated, the grade received in the second attempt will be used to calculate the GPA. Students in degree programs may repeat courses up to a maximum of 2.0 credits. When a course is repeated, the first attempt will remain on a student's transcript but will not be used for credit toward the program. Final Grade Appeals The course instructor bears primary responsibility for assigning the final grade. The final grade appeal process addresses concerns regarding the application of grading criteria to the work submitted and/or the calculation of grades only; requests for relief from a course policy, course structure, or personal circumstances affecting academic performance are not grounds for a final grade appeal and will be denied. A student may submit only one grade appeal per course section. There are four sequential steps a student may take: Step 1: Instructor. Students who believe the final grade received does not reflect their academic performance should consult with"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk5",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "appeal fee will be applied. Grade Submission Undergraduate course final grades must be submitted no later than the end of the first business day which falls at least 7 calendar days after the writing of the final examination. Where no final examination is scheduled, grades must be submitted no later than the end of the first business day that falls 7 calendar days after the last day of the exam period. Grade Revisions Should a grade change be required, the revision must be submitted by the instructor or the chair to the Office of Enrolment Services, with the rationale for the change. Dean's Honour Roll Undergraduate students registered in a degree seeking program will be eligible for Dean's Honour Roll if they have achieved a minimum overall GPA of 10 (A-) in all courses taken from September 1 to August 31. Assessment for the Dean's Honour Roll will be completed in the following Fall term by the Faculty in which the student was most recently registered. Attendance Instructors may set clear attendance requirements in their syllabus. Students may be prohibited by their course instructor from writing a final examination or final assessment should they not meet minimum attendance requirements specified"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_examinations::chunk2",
+          "title": "Examinations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3827&ss=4581&y=92",
+          "text": "percent of the total marks available in the course may be administered during the last week of classes; (3) In a course or section that does not have a final examination scheduled in the examination period, no tests or examinations may be administered during the last week of classes, excepting only small quizzes and the like, worth no more than 10 percent. Deferred Examination Policy Final examinations for any course cannot be deferred more than twice. Students may receive a maximum of five exam deferrals during the completion of their degree. If for reasons of illness or an unavoidable conflict a student cannot write a final exam as scheduled, the student may apply to the instructor for an alternative time or for aegrotat standing, or may appeal to the petitions committee in the academic unit in which the course is offered. If the student does not write the examination, an examination grade of 0 will be assigned. Special Examinations A special examination is any examination, granted by the petitions committee, other than a final or deferred examination. Application for consideration must be made to the registrar within 30 days of the date of the release of final examination results. The"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk3"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.6428571428571429,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported."
+    },
+    {
+      "id": "q04",
+      "question": "What minimum GPA must an undergraduate student achieve to be eligible for the Dean's Honour Roll, and over what period is it assessed?",
+      "type": "factoid",
+      "reference_answer": "A minimum overall GPA of 10 (A-) in all courses taken from September 1 to August 31.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk5"
+      ],
+      "system_answer": "To be eligible for the Dean's Honour Roll, an undergraduate student must achieve a minimum overall GPA of 10 (A-) in all courses taken from September 1 to August 31. The assessment for the Dean's Honour Roll will be completed in the following Fall term by the Faculty in which the student was most recently registered.",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_grades::chunk5",
+        "wlu_ug_cal_2025_2026_medals::chunk0",
+        "wlu_section_s1155_ss4577_sp3805_y92::chunk0",
+        "wlu_ug_cal_2025_2026_medals::chunk1",
+        "wlu_ug_cal_2025_2026_course_regulations::chunk2"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk5",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "appeal fee will be applied. Grade Submission Undergraduate course final grades must be submitted no later than the end of the first business day which falls at least 7 calendar days after the writing of the final examination. Where no final examination is scheduled, grades must be submitted no later than the end of the first business day that falls 7 calendar days after the last day of the exam period. Grade Revisions Should a grade change be required, the revision must be submitted by the instructor or the chair to the Office of Enrolment Services, with the rationale for the change. Dean's Honour Roll Undergraduate students registered in a degree seeking program will be eligible for Dean's Honour Roll if they have achieved a minimum overall GPA of 10 (A-) in all courses taken from September 1 to August 31. Assessment for the Dean's Honour Roll will be completed in the following Fall term by the Faculty in which the student was most recently registered. Attendance Instructors may set clear attendance requirements in their syllabus. Students may be prohibited by their course instructor from writing a final examination or final assessment should they not meet minimum attendance requirements specified"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_medals::chunk0",
+          "title": "Medals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3836&ss=4583&y=92",
+          "text": "Medals The Governor General's Academic Medal: This silver medal is awarded to the undergraduate who achieves the highest academic standing in the graduating class upon graduation from a bachelor degree program. Two silver medals are awarded at the Spring Convocation ceremonies, encompassing graduates from the entire academic year. Alumni Gold Medals - Honours Programs: To qualify for the gold medal, a student must have a minimum GPA of 10.00 (A-) in the senior courses of the honours program, and a minimum cumulative GPA of 10.00 (A-). Each faculty/school or affiliated university-college shall have one gold medal for each convocation period in which it has from 1 to 100 students receiving an honours degree, and an additional gold medal for each additional hundred undergraduate students receiving an honours degree during that convocation period. Alumni Bronze Medals - General Programs: Eligible students must be registered in the graduating year of a General BA or General BSc program and must have attained a minimum cumulative GPA of 10.00 (A-). Each faculty/school and affiliated university-college shall have one bronze medal for each convocation period in which it has from 1 to 100 undergraduate students receiving a general degree, and an additional bronze medal for"
+        },
+        {
+          "chunk_id": "wlu_section_s1155_ss4577_sp3805_y92::chunk0",
+          "title": "Aegrotat Standing Policy - Faculty of Music",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1155&sp=3805&ss=4577&y=92",
+          "text": "Aegrotat Standing Policy - Faculty of Music Process: In exceptional circumstances, a student may be eligible for aegrotat standing, in which case the student may be exempted from a final exam. In most circumstances, legitimate requests for re-scheduling an exam can be accommodated either within the exam period or in the subsequent exam period (refer to the Deferred Exam Policy in the University Undergraduate Regulations chapter). Exceptional circumstances are those where the writing of the final exam involves an unreasonable burden or demonstrable injustice to the student . A student (or delegate) applies to the Faculty of Music Petitions Committee (via the dean's office) requesting aegrotat standing in the course, giving reasons why writing the final exam, even if re-scheduled, would involve an unreasonable burden or demonstrable injustice to the student. This application should be done before the scheduled exam if possible. The Faculty of Music Petitions Committee will review the request and supporting information in light of (a) Faculty regulations (refer to Policy below) and (b) the student's academic record in the course, and communicate its decision to the student. If the recommendation is negative, the student (or delegate) can appeal the decision to the Office of the Dean"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_medals::chunk1",
+          "title": "Medals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3836&ss=4583&y=92",
+          "text": "minimum cumulative GPA of 10.00 (A-). Each faculty/school and affiliated university-college shall have one bronze medal for each convocation period in which it has from 1 to 100 undergraduate students receiving a general degree, and an additional bronze medal for each additional hundred undergraduate students receiving a general degree during that convocation period. Other Eligibility Requirements: To be eligible for any medal, students must be in a degree-seeking program, taking the majority of their courses at Wilfrid Laurier University. Normally, only those students who apply for graduation by the deadline noted in the calendar will be considered for medals. Students graduating from honours programs \"in combination\" across faculties are only considered for medal eligibility for the faculty from which their degree is granted."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_course_regulations::chunk2",
+          "title": "Course Regulations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3825&ss=4581&y=92",
+          "text": "for withdrawing from courses without penalty of failure. Maximum Course Load: Spring Term From May to August inclusive, the maximum number of credits in which students may register in a six-week period is 1.5 credits. Exceptions to this maximum registration regulation must be granted by permission of the appropriate associate dean/assistant dean (or designate) of the faculty. Student International Exchange Laurier students pay tuition and incidental fees to Wilfrid Laurier University and will be invoiced for 2.5 credits per semester through Service Laurier. Students must have a minimum cumulative Grade Point Average of 7.0 at the time of application and at the time of study in order to be eligible for an International Exchange Program. Exchange programs are open to undergraduate degree seeking students during their third or fourth year of study in most disciplines. Students must arrange to have an official transcript sent from the host institution by the end of the next academic term after completing their International Exchange Program. Foreign grades are not used in the calculation of GPA; a grade of CR (Credit) or F (Fail) will be recorded on the student's official transcript beside all courses taken while on exchange. Letter of Permission Courses Students"
+        }
+      ],
+      "cited_chunk_ids": [],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": null,
+      "token_f1_vs_reference": 0.4533333333333333,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported by a retrieved passage, but the answer contains no full inline chunk citation."
+    },
+    {
+      "id": "q05",
+      "question": "According to the Student Regulations policy, what are the two acceptable ways a student can obtain a valid medical excuse slip?",
+      "type": "factoid",
+      "reference_answer": "The student must be examined either by a member of WLU Health Services at the time of illness, or by a qualified off-campus physician at the time of illness who is informed of the reason for the request.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_student_regulations::chunk1",
+        "wlu_ug_cal_2025_2026_student_regulations::chunk2"
+      ],
+      "system_answer": "According to the Student Regulations policy, students can obtain a valid medical excuse slip by being examined by either:\n\n1. A member of the WLU Health Services staff at the time of illness ([wlu_ug_cal_2025_2026_student_regulations::chunk1])\n2. A qualified off-campus physician at the time of illness; the decision to issue a medical excuse slip and the dates for which the excuse slip are valid will be made by the examining doctor ([wlu_ug_cal_2025_2026_student_regulations::chunk2])",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_student_regulations::chunk1",
+        "wlu_ug_cal_2025_2026_student_regulations::chunk2",
+        "wlu_ug_cal_2025_2026_student_regulations::chunk0",
+        "wlu_section_s1157_ss4594_y92::chunk1",
+        "wlu_department_s1152_d3195_y92::chunk1"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_student_regulations::chunk1",
+          "title": "Student Regulations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3838&ss=4584&y=92",
+          "text": "or all of their course components (i.e. lectures, labs, tutorials, performance). Students may be prohibited by their course instructor from writing a final examination should they not meet minimum attendance requirements specified in the syllabus. Medical Excuse Slips There are occasions when students fall ill and are unable to attend classes, write scheduled tests or meet the deadlines for mid-term assignments. Faculty members may offer, at their discretion and without proof of a medical excuse slip, alternate arrangements so that students are able to satisfy the requirements of a course. In the event that a faculty member requests a medical excuse slip, students must comply with one of the following: 1. A student must be examined by a member of the WLU Health Services staff at the time of the illness; the decision to issue a medical excuse slip and the dates for which the excuse slip are valid will be made by the examining doctor or nurse. 2. A student must be examined by a qualified off-campus physician at the time of the illness; the decision to issue a medical excuse slip and the dates for which the excuse slip are valid will be made by the examining doctor"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_student_regulations::chunk2",
+          "title": "Student Regulations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3838&ss=4584&y=92",
+          "text": "student must be examined by a qualified off-campus physician at the time of the illness; the decision to issue a medical excuse slip and the dates for which the excuse slip are valid will be made by the examining doctor who must be informed of the reason for the request. Policy on Submission of Late Assignments Course outlines are required to include a statement specifying any penalties that will be assessed when deadlines for the completion of course components are not met."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_student_regulations::chunk0",
+          "title": "Student Regulations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3838&ss=4584&y=92",
+          "text": "Student Regulations Students who register at Wilfrid Laurier University are subject to, and must become familiar with, the university's rules, regulations and policies and the university will assume that the student has done so. The requirements in this calendar are official rules, regulations and policies of the university. Further rules applicable to students may be found in the sections entitled Student Code of Conduct and Discipline and the University Policies website. The university will not be liable for any loss, damages or other expenses that the cancelling of programs or courses might cause. Mandatory Registration All individuals participating in university courses must be officially registered in that course in the Student Management System. Students who are not registered but participating in courses are deemed to be in violation of university policy and may be asked to cease participation. Attendance Instructors can set clear attendance requirements and the impacts of failing to meet the attendance requirements in their syllabus for any or all of their course components (i.e. lectures, labs, tutorials, performance). Students may be prohibited by their course instructor from writing a final examination should they not meet minimum attendance requirements specified in the syllabus. Medical Excuse Slips There are"
+        },
+        {
+          "chunk_id": "wlu_section_s1157_ss4594_y92::chunk1",
+          "title": "Tuition Fee Appeals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&ss=4594&y=92",
+          "text": "only tuition fee appeals based on medical incapacity or bereavement and which are accompanied by official supporting documentation. The documentation must state the date the student was unable to continue participation in the course (s). Illness-based fee appeals must include an official medical note, complete with dates of illness, date examined by a physician, nature of illness, date the student was no longer able to participate in courses, and expected date of convalescence, if appropriate . Bereavement-based fee appeals must include a death certificate or documentation from the funeral home. Normally, no appeal of any kind will be considered after six months from the last day of the term to which the disputed charges apply. All appeals will be reviewed using the following guidelines: A student is considered to be registered, and is responsible for fees, once courses have been selected online using LORIS. University policy states that students are financially indebted to the university for fees unless registration is cancelled, prior to the commencement of class each session. After classes begin, fees are charged according to the Schedule of Academic and Other Related Dates in the Undergraduate Academic Calendar . Approved refunds only, will be based on last date"
+        },
+        {
+          "chunk_id": "wlu_department_s1152_d3195_y92::chunk1",
+          "title": "Medical Foundations",
+          "url": "https://academic-calendar.wlu.ca/department.php?cal=1&d=3195&s=1152&y=92",
+          "text": "the Medical Foundations Partnership Option comprises mostly elective courses in their degree program. St. Georges University School of Medicine (SGU) St. Georges University School of Medicine Partnership does not require Laurier applicants to submit a Medical School Admissions Test (MCAT) score as part of a medical school application unless the student already has an MCAT score, has an appointment to write the MCAT or is a citizen or Permanent Resident of the United States. Therefore, students can apply for provisional acceptance into the SGU School of Medicine upon applying to Laurier, anytime during their undergraduate studies or up to five (5) years after graduation. SGU application fees are waived, and the partnerships benefits will automatically be recognized. A Laurier student with provisional acceptance into the SGU School of Medicine will be fully admitted by SGU into their medical program upon receiving the Medical Foundations Partnership Option and graduating with either a three- or four-year Bachelor's degree. A Laurier student who does not receive a provisional acceptance upon application, but a deferred decision will be provided with feedback and resources to use if they choose to apply again. American University of the Caribbean School of Medicine (AUC) The American University of"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_student_regulations::chunk1",
+        "wlu_ug_cal_2025_2026_student_regulations::chunk2"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": 1,
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.5,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correctly gives both acceptable methods and is supported."
+    },
+    {
+      "id": "q06",
+      "question": "What GPA range keeps a General BA/BSc degree student on academic probation rather than requiring them to withdraw?",
+      "type": "factoid",
+      "reference_answer": "A cumulative GPA between 2.00 (D) and 3.99 places the student on academic probation instead of requiring withdrawal.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+      ],
+      "system_answer": "To determine the GPA range that keeps a General BA/BSc degree student on academic probation rather than requiring them to withdraw, we can look at the relevant information in the provided context.\n\nAccording to [wlu_ug_cal_2025_2026_progression_requirements::chunk0], students with a cumulative GPA between 2.00 (D) and 3.99 are placed on academic probation for 4.0 further credit attempts, whereas those below 2.00 must withdraw from the university.\n\nHowever, it's also mentioned in [wlu_ug_cal_2025_2026_progression_requirements::chunk4] that students enrolled in honours programs (excluding Year 1 BBA students) who fail to achieve the standing required for the next year may proceed on academic probation. For non-honours General BA/BSc degree students, it's stated that those with a cumulative GPA between 2.00 and 3.99 are placed on academic probation.\n\nTherefore, based on [wlu_ug_cal_2025_2026_progression_requirements::chunk0] and [wlu_ug_cal_2025_2026_progression_requirements::chunk4], the GPA range that keeps a General BA/BSc degree student on academic probation rather than requiring them to withdraw is between 2.00 (D) and 3.99.\n\nHowever, it's also worth noting that students who fail more than 5.0 credits (or equivalent) will be required to withdraw from the university, regardless of their GPA [wlu_ug_cal_2025_2026_progression_requirements::chunk0].",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk4",
+        "wlu_section_s1160_ss4611_y92::chunk0",
+        "wlu_section_s1153_ss4570_y92::chunk5",
+        "wlu_section_s1151_ss4557_y92::chunk3"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "Progression Requirements Progression and Graduation Requirements: Degree Programs Students in a general BA/BSc degree program without designation may progress and graduate if they achieve an overall grade point average (GPA) of 4.00. A student whose cumulative GPA is less than 4.00 but not less than 2.00 (D) will be allowed to proceed on academic probation for 4.0 further credit attempts. A student whose cumulative GPA is less than 2.00 must withdraw from the university. Academic decisions are made at the completion of each full year of study in May or upon completion of a minimum of 4.0 credit attempts. Students who fail more than 5.0 credits (or equivalent, including repeated courses) will be required to withdraw from the university; all failed grades on the transcript are counted, including repeated courses and XF, DR. Academic Probation: General BA/BSc Degree Programs An undergraduate student is placed on academic probation in a General degree program without designation when they have attempted a minimum of 4.0 credits at Laurier and achieve a GPA between 2.00 (D) and 3.99. To clear probation, students must raise the cumulative GPA to at least 4.00 (C-) by the end of the probationary period. A student who fails to"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk4",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "4, and graduation requires 7.00 (B-) in the honours major(s) and 6.00 overall. Bachelor of Music Therapy students additionally need a minimum cumulative GPA of 5.00 in Psychology courses for progression to Year 4 and graduation. Academic Probation: Honours Degree Programs Students enrolled in honours BBA, BBTM, BFAA, BKin, BMus, BMusTh, and BSW programs (excluding Year 1 BBA students) who fail to achieve the standing required for the next year may, on the recommendation of the chair and dean, proceed on academic probation; an honours student in these degrees may proceed on probation only once. Students enrolled in Honours BA or BSc programs are excluded from progressing in honours on probation: if they do not meet the major GPA requirement they must revise their major or move to the General degree program without designation; if their overall GPA between 2.00 and 3.99 is deficient for honours, they are placed in the General degree program on academic probation, and those below 2.00 on a minimum of 4.0 attempted credits must withdraw. Concentration or Specialization in a Major A concentration (or specialization) is a structured plan of study within a major requiring a minimum of 1.5 credits, typically included within the credits"
+        },
+        {
+          "chunk_id": "wlu_section_s1160_ss4611_y92::chunk0",
+          "title": "Transferring from University or College Degree Program",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1160&ss=4611&y=92",
+          "text": "Transferring from University or College Degree Program Anchors Admission Requirements Transfer Credit Part-Time Admission on Probation Part-Time Admission on Probation for Students Required to Withdraw Admission Requirements Transfer students will be selected for admission on a competitive basis. Normally, a minimum cumulative grade point average (GPA) of 7.00 (B-) will be required for full-time studies. However, a higher average may be required for some programs. A GPA lower than 7.0 (to a minimum GPA of 5.0) will be considered for admission to part-time programs. Possession of the minimum requirements for entry does not guarantee admission. If you do not meet the above admission requirements, or have been required to withdraw from a university or postsecondary institution, you may be considered for part-time admission on probation to a General BA/BSc program , without designation  at the discretion of the Admissions Committee. Refer to the section, Part-time Admission on probation for additional details. The applicant is responsible for disclosing all previous postsecondary education at the time application and for requesting official transcripts from all postsecondary schools, and if requested, secondary school. The transcript(s) must be sent directly from the issuing institution to the Admissions Office at Laurier. Upon receipt and review"
+        },
+        {
+          "chunk_id": "wlu_section_s1153_ss4570_y92::chunk5",
+          "title": "Academic Regulations for All Honours Programs",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1153&ss=4570&y=92",
+          "text": "year of their program must proceed in Honours Arts or the general BA program or may be required to withdraw if general progression requirements are not met. Honours BA programs are excluded from academic probation regulations. Students are expected to choose a major by the end of Year 1 (5.0 credits). For those who are still undecided at that point, they may continue in Honours BA Arts up to the time when they have completed 15.0 credits. Honours BA Arts students progress through Year 1, Year 2 and Year 3 if they achieve a cumulative GPA of 4.00 (C-). When the 15.0 credits have been successfully completed, normally by the end of Year 3, students must make a choice whether to graduate with a General BA degree without designation, or to declare an honours program and continue into Year 4. It is the responsibility of the student to fulfill the requirements of the honours program. Students who fail to achieve a cumulative GPA of 4.00 must proceed in the general program or may be required to withdraw if general progression requirements are not met. Honours BA programs are excluded from academic probation regulations. Unless other program regulations apply, students who"
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4557_y92::chunk3",
+          "title": "Regulations for All Honours Programs",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4557&y=92",
+          "text": "cumulative GPA of 4.00 (C-) in Faculty of Arts credits. When the 15.0 credits have been successfully completed, normally by the end of Year 3, students must make a choice whether to graduate with a General BA degree without designation, or to declare an honours program and continue into Year 4. It is the responsibility of the student to fulfill the requirements of the honours program. Students who fail to achieve a cumulative GPA of 4.00 in Faculty of Arts credits must proceed in the general program or may be required to withdraw if general progression requirements are not met. Honours BA and BSc programs are excluded from academic probation regulations. Unless other department regulations apply, students who have failed a course may proceed in the honours program, provided they have the required average. (For calculation of a GPA involving a repeated course, refer to the section, Grades , in the University Undergraduate Regulations chapter.) Such a student must repeat a failed course if it is a required course. If it is not a course required for the program, the student may repeat the course, or take an additional course. No course may be attempted more than twice. At the"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk4",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk4",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.136,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct. The additional withdrawal rule is also supported by the retrieved passage."
+    },
+    {
+      "id": "q07",
+      "question": "For an Honours Degree with a single major, how many total credits (or equivalent) must a student complete at Wilfrid Laurier University, and how many of those must be senior credits in the honours program?",
+      "type": "factoid",
+      "reference_answer": "A minimum of 10.0 credits (or equivalent) at Wilfrid Laurier University overall, including at least 5.0 senior credits in the honours program.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_residence_requirements::chunk0"
+      ],
+      "system_answer": "For an Honours Degree with a single major, a student must complete at least 5.0 senior credits in the honours program ([wlu_ug_cal_2025_2026_residence_requirements::chunk0]).",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_residence_requirements::chunk0",
+        "wlu_program_s1151_d3091_p7040_y92::chunk0",
+        "wlu_program_s1165_d3187_p7307_y92::chunk0",
+        "wlu_program_s1153_d3144_p7214_y92::chunk0",
+        "wlu_section_s1152_ss4564_y92::chunk1"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_residence_requirements::chunk0",
+          "title": "Residence Requirements for all Designations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3832&ss=4583&y=92",
+          "text": "Residence Requirements for all Designations Honours Degree: For honours degrees, all students, including those transferring from another university, must complete a minimum of 10.0 credits (or equivalent) at Wilfrid Laurier University, including at least: Honours Degree (single major) - 5.0 senior credits in the honours program; Honours Degree (major \"in Combination\") - 2.5 senior credits in each honours program; Simultaneous honours degree - 5.0 senior credits in each honours program. General BA/BSc Degree with Major: All students must complete a minimum of 6.0 senior credits including 5.0 senior credits in the major program at Wilfrid Laurier University. General BA/BSc Degree without Designation: All students, including those transferring from another university, must complete a minimum of 5.0 senior credits at Wilfrid Laurier University. Minor: The minimum requirement for a minor consists of 3.0 credits, no fewer than 2.0 of which shall be senior credits and no fewer than 2.0 of which shall be obtained at Wilfrid Laurier University. Option: The minimum requirement for an option consists of 4.0 credits, no fewer than 2.0 of which shall be senior credits and no fewer than 2.0 shall be obtained at Wilfrid Laurier University. Undergraduate Diploma: The minimum requirement for an undergraduate diploma consists"
+        },
+        {
+          "chunk_id": "wlu_program_s1151_d3091_p7040_y92::chunk0",
+          "title": "General BA without Designation",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3091&p=7040&s=1151&y=92",
+          "text": "General BA without Designation Faculty of Arts Additional Information Progression and Graduation Requirements Course Distribution Note Progression and Graduation Requirements Students in a general Bachelor of Arts (BA) degree program without a major, option or minor may progress and graduate if they achieve an overall grade point average of 4.00 (C-). Top Course Distribution A general BA degree program without designations must satisfy the following requirements: at least 15.0 credits in total, including: at least 8.0 credits at the senior level (200, 300 or 400 level) at least 8.0 credits taken in the Faculty of Arts, Faculty of Science ( courses in ES, GESC, GG, PS only), or Lazaridis School of Business and Economics (courses in EC only) (may include credits taken elsewhere that are deemed equivalent by the University) a maximum of 3.0 credits in Business a minimum of 5.0 senior credits must be taken at Wilfrid Laurier University. Top Note The Business course maximum includes all Business, Commerce and Management courses taken at another post-secondary institution. Top"
+        },
+        {
+          "chunk_id": "wlu_program_s1165_d3187_p7307_y92::chunk0",
+          "title": "General BA Without Designation",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3187&p=7307&s=1165&y=92",
+          "text": "General BA Without Designation This program is available on a full- and part-time basis. Additional Information Progression and Graduation Requirements Course Distribution Progression and Graduation Requirements Students in a general Bachelor of Arts (BA) degree program without a major, option or minor may progress and graduate if they achieve an overall grade point average of 4.00 (C-). Top Course Distribution A general BA degree program without designation must satisfy the following requirements: at least 15.0 credits in total, including: at least 8.0 credits at the senior level (200, 300 or 400 level) at least 8.0 credits offered through the Faculty of Liberal Arts, Faculty of Human and Social Sciences, Faculty of Arts ( courses in HI and EN only), Faculty of Science (courses in PS only), or Faculty of Social Work (may include credits taken elsewhere that are deemed equivalent by the university) a maximum of 3.0 credits in Business a minimum of 5.0 senior credits must be taken at Wilfrid Laurier University. The General BA without Designation may be completed via online delivery at the Brantford campus Note : The Business course maximum includes all Business, Business Technology Management, Commerce, and Management courses taken at another post-secondary institution. Top"
+        },
+        {
+          "chunk_id": "wlu_program_s1153_d3144_p7214_y92::chunk0",
+          "title": "General BA without Designation",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3144&p=7214&s=1153&y=92",
+          "text": "General BA without Designation This program is available on a full- and part-time basis. Additional Information Progression and Graduation Requirements Course Distribution Progression and Graduation Requirements Students in a general Bachelor of Arts (BA) degree program without a major, option or minor may progress and graduate if they achieve an overall grade point average of 4.00 (C-). Top Course Distribution A general BA degree program without designation must satisfy the following requirements: at least 15.0 credits in total, including: at least 8.0 credits at the senior level (200, 300 or 400 level) at least 8.0 credits offered through the Faculty of Liberal Arts, Faculty of Human and Social Sciences, Faculty of Arts (HI and EN only), Faculty of Science (PS only) or Faculty of Social Work (may include credits taken elsewhere that are deemed equivalent by the university) a maximum of 3.0 credits in Business a minimum of 5.0 senior credits must be taken at Wilfrid Laurier University. Note : The Business course maximum includes all Business, Business Technology Management, Commerce, and Management courses taken at another post-secondary institution. Top"
+        },
+        {
+          "chunk_id": "wlu_section_s1152_ss4564_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1152&ss=4564&y=92",
+          "text": "Education and the Professional Experience Program Option. Honours students have a wide choice of secondary programs available to them. Honours students in all programs may be eligible for the Management Option, Applied Mathematics Option, Environmental Science Option (for Honours Biology and Chemistry students), or the various options described in each faculty section , as well as Co-operative Education , a work-study program. Anchors Regulations Governing Minors/Options Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in disciplines within the same department , except as specifically authorized by the program. Exceptions may be clarified with an Academic Advisor. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_residence_requirements::chunk0"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.4074074074074074,
+      "human_correct": false,
+      "human_supported": true,
+      "human_review_note": "Incomplete: gives the 5.0 senior-credit requirement but omits the required 10.0 total Laurier credits."
+    },
+    {
+      "id": "q08",
+      "question": "What minimum GPA must a student have, in both the senior courses of the honours program and cumulatively, to qualify for an Alumni Gold Medal?",
+      "type": "factoid",
+      "reference_answer": "A minimum GPA of 10.00 (A-) in the senior courses of the honours program, and a minimum cumulative GPA of 10.00 (A-).",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_medals::chunk0"
+      ],
+      "system_answer": "To qualify for an Alumni Gold Medal, a student must have a minimum GPA of 10.00 (A-) in the senior courses of the honours program, and a minimum cumulative GPA of 10.00 (A-).",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_medals::chunk0",
+        "wlu_ug_cal_2025_2026_medals::chunk1",
+        "wlu_section_s1151_ss4554_y92::chunk14",
+        "wlu_section_s1151_ss4554_y92::chunk47",
+        "wlu_program_s1151_d3083_p7021_y92::chunk4"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_medals::chunk0",
+          "title": "Medals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3836&ss=4583&y=92",
+          "text": "Medals The Governor General's Academic Medal: This silver medal is awarded to the undergraduate who achieves the highest academic standing in the graduating class upon graduation from a bachelor degree program. Two silver medals are awarded at the Spring Convocation ceremonies, encompassing graduates from the entire academic year. Alumni Gold Medals - Honours Programs: To qualify for the gold medal, a student must have a minimum GPA of 10.00 (A-) in the senior courses of the honours program, and a minimum cumulative GPA of 10.00 (A-). Each faculty/school or affiliated university-college shall have one gold medal for each convocation period in which it has from 1 to 100 students receiving an honours degree, and an additional gold medal for each additional hundred undergraduate students receiving an honours degree during that convocation period. Alumni Bronze Medals - General Programs: Eligible students must be registered in the graduating year of a General BA or General BSc program and must have attained a minimum cumulative GPA of 10.00 (A-). Each faculty/school and affiliated university-college shall have one bronze medal for each convocation period in which it has from 1 to 100 undergraduate students receiving a general degree, and an additional bronze medal for"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_medals::chunk1",
+          "title": "Medals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3836&ss=4583&y=92",
+          "text": "minimum cumulative GPA of 10.00 (A-). Each faculty/school and affiliated university-college shall have one bronze medal for each convocation period in which it has from 1 to 100 undergraduate students receiving a general degree, and an additional bronze medal for each additional hundred undergraduate students receiving a general degree during that convocation period. Other Eligibility Requirements: To be eligible for any medal, students must be in a degree-seeking program, taking the majority of their courses at Wilfrid Laurier University. Normally, only those students who apply for graduation by the deadline noted in the calendar will be considered for medals. Students graduating from honours programs \"in combination\" across faculties are only considered for medal eligibility for the faculty from which their degree is granted."
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4554_y92::chunk14",
+          "title": "Co-operative Education",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4554&y=92",
+          "text": "co-op fee in each of four academic terms, as detailed in the fee schedule on the co-op website. To obtain the co-op designation, students must complete all the requirements of both their academic program and the co-op program. For a complete description of the academic program, refer to the academic requirements of the departments offering honours programs. Students completing the program will have the notation \"Co-operative Education\" appended to their transcript and noted on their degree. Students receive a half-credit for the co-op fundamentals course and for each work term. Co-op credits are in addition to a students academic program and are not included in a students overall GPA or in their credit count for degree completion. Application Procedure Students apply to the Communication Studies Co-op program at the beginning of their second year. The deadline for applying for admission is the date stipulated on the Laurier website. The application process includes the following components: i. completion of an online application, ii. full-time registration in the Honours BA Communication Studies program, iii. submission of a résumé, and iv. an admission interview. In order to qualify for an admission interview, applicants must obtain a minimum GPA of 7.00 overall as of"
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4554_y92::chunk47",
+          "title": "Co-operative Education",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4554&y=92",
+          "text": "fee schedule on the co-op website. To obtain the co-op designation, students must complete all the requirements of both their academic program and the co-op program. For a complete description of the academic program, refer to the academic requirements of the departments offering honours programs. Students completing the program will have the notation \"Co-operative Education\" appended to their transcript and noted on their degree. Students receive a half-credit for the co-op fundamentals course and for each work term. Co-op credits are in addition to a students academic program and are not included in a students overall GPA or in their credit count for degree completion. Application Procedure Students apply to the Philosophy Co-op program at the beginning of their second year. The deadline for applying for admission is the date stipulated on the Laurier website. Students on study permits may apply to co-op programs at Laurier. Enrolment in co-op is limited, and the admission process is competitive. Application procedure includes: i. completion of an online application, ii. full-time registration in the Honours BA Philosophy program, iii. submission of a résumé, iv. an admission interview In order to qualify for an admission interview, applicants must obtain a minimum GPA of 7.00"
+        },
+        {
+          "chunk_id": "wlu_program_s1151_d3083_p7021_y92::chunk4",
+          "title": "Honours BA Global Studies with Concentrations",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3083&p=7021&s=1151&y=92",
+          "text": "the fee schedule on the co-op website. To obtain the co-op designation, students must complete all the requirements of both their academic program and the co-op program. For a complete description of the academic program, refer to the academic requirements of the departments offering honours programs. Students completing the program will have the notation \"Co-operative Education\" appended to their transcript and noted on their degree. Students receive a half-credit for the co-op fundamentals course and for each work term. Co-op credits are in addition to a students academic program and are not included in a students overall GPA or in their credit count for degree completion. Application Procedure Students apply to the Global Studies Co-op program at the beginning of their second year. The deadline for applying for admission is the date stipulated on the Laurier website. Students on study permits may apply to co-op programs at Laurier. Enrolment in co-op is limited, and the admission process is competitive. Application procedure includes: i. completion of an online application ii. full-time registration in Honours BA Global Studies iii. submission of a résumé iv. an admission interview In order to qualify for an admission interview, applicants must obtain a minimum GPA of"
+        }
+      ],
+      "cited_chunk_ids": [],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 1.0,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": null,
+      "token_f1_vs_reference": 0.8135593220338984,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported, but the answer contains no full inline chunk citation."
+    },
+    {
+      "id": "q09",
+      "question": "In the Faculty of Science, what minimum overall GPA (and what minimum GPA in mandatory junior foundation courses) does an honours BA/BSc student normally need to progress from Year 1 to Year 2?",
+      "type": "factoid",
+      "reference_answer": "A minimum GPA of 4.00 (C-) overall, and completion of all mandatory junior foundation courses with a minimum GPA of 5.0 (C).",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_science_honours_regulations::chunk0"
+      ],
+      "system_answer": "For the Faculty of Science, most honours BA and BSc students may progress from Year 1 to Year 2 with a minimum GPA of 4.00 overall and completion of mandatory junior foundation courses with a minimum GPA of 5.0 [wlu_ug_cal_2025_2026_progression_requirements::chunk2].",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk2",
+        "wlu_ug_cal_2025_2026_science_honours_regulations::chunk0",
+        "wlu_ug_cal_2025_2026_science_honours_regulations::chunk2",
+        "wlu_program_s1152_d3132_p7171_y92::chunk3",
+        "wlu_section_s1152_ss4565_y92::chunk39"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk2",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "University College, students progress year to year if they achieve a GPA of 4.00 (C-) overall. Faculty of Arts honours students also require a minimum major GPA of 5.00 to proceed to year 4 in the major. To graduate with an honours major in the Faculty of Arts, students need a GPA of 5.00 overall and 7.00 (B-) in the honours major. For the Faculty of Science, most honours BA and BSc students may progress from Year 1 to Year 2 with a minimum GPA of 4.00 overall and completion of mandatory junior foundation courses with a minimum GPA of 5.0. Progression to Years Three and Four requires a minimum GPA of 4.0 overall. Graduation generally requires a minimum GPA of 5.00 overall and 5.00 or 7.00 in the honours major depending on the discipline (for example, Biology, Chemistry and Biochemistry, Data Science, Environmental Science, Mathematics, Computer Science and Physics, and Water Science and Environmental Health require 5.00 in the major, while Geography and Environmental Studies and Psychology programs require 7.00 in the major). Health Sciences honours students require a minimum GPA of 6.00 (C+) overall. For the Bachelor of Business Administration program, progression to Year 2 requires completion of"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_science_honours_regulations::chunk0",
+          "title": "Regulations for All Honours Programs (Faculty of Science)",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1152&ss=4563&y=92",
+          "text": "Regulations for All Honours Programs (Faculty of Science) All students registered in honours programs offered by the Faculty of Science are subject to the following regulations: 1. An honours degree program must consist of a minimum of 20.0 credits, including at least 9.0 senior credits in the program, or at least 6.0 senior credits in each program for an honours \"in combination\" program. 2. Progression Requirements: Most honours BA and BSc students may progress from Year 1 to Year 2 in an honours subject if they achieve a minimum GPA of 4.00 (C-) overall, and completion of all mandatory junior foundation courses with a minimum GPA of 5.0 (C). Progression to Years Three and Four require a minimum GPA of 4.0 overall. Progression requirements for the Honours Bachelor of Kinesiology program from year-to-year are a minimum GPA of 5.00 (C) in Kinesiology and Physical Education courses, and a minimum overall GPA (including KP courses) of 5.00 (C). Graduation Requirements: Honours students in Biology, Chemistry and Biochemistry, Data Science, Environmental Science, Honours Science, Mathematics, Computer Science and Physics, and Water Science and Environmental Health graduate in an honours major with a minimum GPA of 5.00 (C) overall and a minimum 5.00"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_science_honours_regulations::chunk2",
+          "title": "Regulations for All Honours Programs (Faculty of Science)",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1152&ss=4563&y=92",
+          "text": "students by October 1. 5. Students enrolled in honours BA or BSc programs who fail to achieve the minimum overall GPA required for progression must proceed in the general program on probation or may be required to withdraw if general progression requirements are not met. 6. Honours BA and BSc students must hold credit in each mandatory junior foundation course to progress to Year Two. No course may be attempted more than twice. 7. Students are eligible to transfer programs upon completion of 4.0 Laurier credits, at the discretion of the department. Program transfers require a minimum GPA of 4.00 (C-) overall, a minimum GPA of 5.00 (C) in all courses in the major discipline. 8. Any exceptions to the honours regulations require the written approval of both the department and the dean; exceptions that would make the number of credits required for graduation fewer than 20.0 are not permitted. 9. Students who successfully complete all credits of an honours program but cannot graduate from that honours program due to insufficient GPA may receive a BA, BSc, or BKin degree (without General or Honours designation) denoting the major. For Kinesiology and Psychology, an overall and major GPA of 5.00 must"
+        },
+        {
+          "chunk_id": "wlu_program_s1152_d3132_p7171_y92::chunk3",
+          "title": "Honours BSc Science",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3132&p=7171&s=1152&y=92",
+          "text": "course schedules. Honours BSc Science students are strongly advised to discuss plans with an Academic Advisor prior to course registration. A maximum of 7.0 credits are permitted at the junior (100) level. 1.0 credit is required outside the Faculty of Science and Department of Health Studies courses noted in Program Note 1, but can include GG102 . Progression into Year Two requires a minimum overall GPA of 5.00. Progression into subsequent years requires a minimum overall GPA of 4.00. Graduation requires a minimum GPA of 5.00 in all Science courses (any course offered by the Faculty of Science), and a minimum overall GPA of 5.00. A maximum of two adjunct credentials, including from disciplines within the Faculty of Science (such as minors or options) may be declared, and may have additional requirements. This major cannot be combined with any other BSc program. Refer to the Faculty of Science and University-wide rules in these sections. Top"
+        },
+        {
+          "chunk_id": "wlu_section_s1152_ss4565_y92::chunk39",
+          "title": "Co-operative Education",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1152&ss=4565&y=92",
+          "text": "suitable employment available to co-op students. Employers supervise their students and evaluate their workplace performance. Co-op staff members monitor each student's progress during the work term. The co-op curriculum supports student learning goals, personal evaluation and reflection; students are required to set goals each term and write work term reports. Employers compensate students for the work they perform. Students pay a co-op fee in the fall term of Year 3 and a double fee in the winter term. To obtain the Professional Experience Program designation, students must complete all the requirements of both their academic program and the experience program. Students completing the program will have the notation \"Professional Experience Program\" appended to their transcript and noted on their degree. No academic credit is available for participation in this program. Application Procedure Students apply online to PEP. The deadline to apply is normally the first day of September of Year 3. To be eligible, Honours BSc/BA Computer Science students must have full-time status and be in third year. The minimum requirements by the end of second year are an overall cumulative GPA of 7.0, or an overall cumulative GPA of 6.5 and a GPA of 7.0 in Computer Science courses."
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk2"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.5,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.5753424657534246,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correct and supported."
+    },
+    {
+      "id": "q10",
+      "question": "Combining the Principal Rules and Progression Requirements policies: what regulation applies to a student re-entering their program after 18+ consecutive months away, and separately, at what cumulative GPA does a General BA/BSc student become required to withdraw?",
+      "type": "multi_hop",
+      "reference_answer": "Under the Principal Rules, a student re-entering after 18+ consecutive months away is governed by the academic regulations in effect at the time of re-entry. Separately, under Progression Requirements, a General BA/BSc student whose cumulative GPA is less than 2.00 must withdraw from the university.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+      ],
+      "system_answer": "To determine which regulation applies to a student re-entering their program after 18+ consecutive months away, we need to look at [wlu_ug_cal_2025_2026_principal_rules::chunk1] and [wlu_section_s1153_ss4570_y92::chunk4]. According to these chunks, when a student is not registered for a period of 18 or more consecutive months, the academic regulations in effect at the time of re-entry apply.\n\nTo determine at what cumulative GPA a General BA/BSc student becomes required to withdraw, we need to look at [wlu_ug_cal_2025_2026_progression_requirements::chunk0]. According to this chunk, a student whose cumulative GPA is less than 2.00 must withdraw from the university.",
+      "retrieved_chunk_ids": [
+        "wlu_section_s1167_ss4634_y92::chunk4",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+        "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+        "wlu_ug_cal_2025_2026_principal_rules::chunk0",
+        "wlu_section_s1153_ss4570_y92::chunk4"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_section_s1167_ss4634_y92::chunk4",
+          "title": "Academic Programs at Laurier",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1167&ss=4634&y=92",
+          "text": "regulations , course registration and progression requirements are contained within the University Undergraduate Regulations chapter and concern all undergraduate students. The academic regulations governing a student's program are those in effect at the time of initial registration at Wilfrid Laurier University, except that when academic regulations change prior to the completion of the program, the student may choose to have the new regulations apply. All course and grade point average regulations of the new program must be followed. A student, who is not registered for a period of 18 consecutive months or more, must follow the regulations that are in effect at the time of re-entry. Consult the University Undergraduate Regulations chapter, or the appropriate academic department for more information regarding these and all other university-wide undergraduate requirements."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk0",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "Progression Requirements Progression and Graduation Requirements: Degree Programs Students in a general BA/BSc degree program without designation may progress and graduate if they achieve an overall grade point average (GPA) of 4.00. A student whose cumulative GPA is less than 4.00 but not less than 2.00 (D) will be allowed to proceed on academic probation for 4.0 further credit attempts. A student whose cumulative GPA is less than 2.00 must withdraw from the university. Academic decisions are made at the completion of each full year of study in May or upon completion of a minimum of 4.0 credit attempts. Students who fail more than 5.0 credits (or equivalent, including repeated courses) will be required to withdraw from the university; all failed grades on the transcript are counted, including repeated courses and XF, DR. Academic Probation: General BA/BSc Degree Programs An undergraduate student is placed on academic probation in a General degree program without designation when they have attempted a minimum of 4.0 credits at Laurier and achieve a GPA between 2.00 (D) and 3.99. To clear probation, students must raise the cumulative GPA to at least 4.00 (C-) by the end of the probationary period. A student who fails to"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+          "title": "Principal Rules",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3824&ss=4581&y=92",
+          "text": "program, dean or associate dean/assistant dean of the faculty), the student is bound by the requirements of the program as they exist at the time they enter the program. Students who are required to transfer from honours to general, may meet the academic regulations in effect for the general program without designation at the time of transfer or those in effect at the time of initial registration in the honours program. If the student is not registered in any Wilfrid Laurier University course for a period of 18 or more consecutive months, the academic regulations in effect at the time of re-entry to the academic program shall apply. Students may not hold a minor in a field in which they have an honours major or option."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_principal_rules::chunk0",
+          "title": "Principal Rules",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3824&ss=4581&y=92",
+          "text": "Principal Rules The academic regulations include the requirements which must be fulfilled in order to graduate with a given degree, as well as any general rules which structure the academic experience of the student. Such rules pertain to standards and procedures used in determining academic standing and progression, methods of evaluation, registration in courses, and overall conduct of the student. For non-degree students, the academic regulations for the general-level degree programs will apply except where additional requirements are specified. The academic regulations governing a student's program shall be those in effect at the time of initial registration at Wilfrid Laurier University, except that when academic regulations are changed prior to the completion of the academic program, the student may choose to have the new set of regulations apply. Exceptions to this rule are detailed below: Where a student requests a change in program, and the change is authorized by an official of the university (chair/undergraduate advisor of department of the program, dean or associate dean/assistant dean of the faculty), the student is bound by the requirements of the program as they exist at the time they enter the program. Students who are required to transfer from honours to general, may"
+        },
+        {
+          "chunk_id": "wlu_section_s1153_ss4570_y92::chunk4",
+          "title": "Academic Regulations for All Honours Programs",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1153&ss=4570&y=92",
+          "text": "basis. For progression, the requirement will be a minimum overall GPA of 4.00 (C-). For graduation, a minimum cumulative GPA of 7.00 (B-) in each major and a minimum overall GPA of 5.00 is required. Some programs have additional progression requirements stated in the program description. Refer to Regulation 4 below. Honours students enrolled in a maximum of two minors/options and must satisfy the progression and graduation requirements for those programs. Where student demand for entry or progression into Year 2 of an honours program exceeds the availability of student spaces, students who meet the minimum criteria for progression from Year 1 to Year 2 will be considered for admission on the basis of their overall GPA (from all courses taken at Wilfrid Laurier University). Programs that intend to use other forms of GPA calculation must so advise students by October 1. Students enrolled in honours programs who have failed to achieve the standing required for admission to the subsequent year of their program must proceed in Honours Arts or the general BA program or may be required to withdraw if general progression requirements are not met. Honours BA programs are excluded from academic probation regulations. Students are expected to"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+        "wlu_section_s1153_ss4570_y92::chunk4",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk0"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": 1,
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 0.5,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.524390243902439,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correctly answers both parts and is supported."
+    },
+    {
+      "id": "q11",
+      "question": "What GPA does a student need to complete a minor (per Progression Requirements), and separately, what is the minimum number of credits -- and how many of those must be earned at Laurier -- required for a minor (per Residence Requirements)?",
+      "type": "multi_hop",
+      "reference_answer": "Per Progression Requirements, a minimum cumulative GPA of 4.5 is required for a minor. Per Residence Requirements, a minor requires a minimum of 3.0 credits, with at least 2.0 senior credits and at least 2.0 credits obtained at Wilfrid Laurier University.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk5",
+        "wlu_ug_cal_2025_2026_residence_requirements::chunk0"
+      ],
+      "system_answer": "To complete a minor, a student needs to achieve a cumulative GPA of at least 4.50 on all courses of the minor subject ([wlu_program_s1154_d3156_p7254_y92::chunk0]).\n\nFor a minor, a minimum of 3.0 credits is required, with 2.0+ senior credits required ([wlu_section_s1151_ss4558_y92::chunk1] and [wlu_section_s1153_ss4573_y92::chunk1]). No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University ([wlu_section_s1151_ss4558_y92::chunk1] and [wlu_section_s1153_ss4573_y92::chunk1]).\n\nI don't know about the specific number of credits that must be earned at Laurier for a minor.",
+      "retrieved_chunk_ids": [
+        "wlu_program_s1154_d3156_p7254_y92::chunk0",
+        "wlu_section_s1151_ss4558_y92::chunk1",
+        "wlu_section_s1165_ss4620_y92::chunk1",
+        "wlu_section_s1153_ss4573_y92::chunk1",
+        "wlu_ug_cal_2025_2026_progression_requirements::chunk1"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_program_s1154_d3156_p7254_y92::chunk0",
+          "title": "Option/Minor in Another Field with Economics majors",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3156&p=7254&s=1154&y=92",
+          "text": "Option/Minor in Another Field with Economics majors Students in Honours BA Economics programs may choose to organize their elective courses in such a way as to meet the requirements for an option/minor to a maximum of two, in a subject other than Economics. Additional courses may be necessary to fulfill these requirements, as well as those of the honours program. The following regulations will apply: All common and program requirements for the option or minor must be fulfilled. (Refer also to the Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , and Martin Luther University College . Student must achieve a cumulative GPA of at least 4.50 on all courses of the minor subject. This regulation does not apply when a greater minimum GPA is required for the option or minor chosen. 1.0 credit (or equivalent) taken on a Letter of Permission basis, may be counted towards the minor requirement. An honours student may receive designation for only two options/minors."
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4558_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4558&y=92",
+          "text": "Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline . Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation (March-April)"
+        },
+        {
+          "chunk_id": "wlu_section_s1165_ss4620_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1165&ss=4620&y=92",
+          "text": "Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation"
+        },
+        {
+          "chunk_id": "wlu_section_s1153_ss4573_y92::chunk1",
+          "title": "Regulations Combining Honours with a Secondary Minor/Option",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1153&ss=4573&y=92",
+          "text": "Regulations Governing Minors/Options Regulations pertaining to all Minors / Options include: Minors : Minimum of 3.0 credits , with 2.0+ senior credits required. Options : Minimum of 4.0 credits, with 2.0+ senior credits required. No fewer than 2.0 credits shall be obtained at Wilfrid Laurier University. Must be adjunct to the major ; no student may declare a major and a minor in the same discipline. Maximum of two minors/options allowed. All common and program requirements for the secondary program must be fulfilled. Minimum cumulative GPA of 4.5 is required for a minor. If an option or minor requires a higher GPA, that GPA applies. Not available to those in undesignated General BA and General BSc programs. Majors, specializations, concentrations and minors (including options) are all printed on an official transcript. Only majors are printed on the degree parchment. Requirements for specific minors/options are included in the Departments section of the: Faculty of Arts , Faculty of Education , Faculty of Human and Social Sciences , Faculty of Liberal Arts , Faculty of Music , Faculty of Science , Lazaridis School of Business and Economics - Economics Department and Martin Luther University College . Declare a minor/option using LORIS confirmation"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_progression_requirements::chunk1",
+          "title": "Progression Requirements",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3828&ss=4581&y=92",
+          "text": "of 4.0 credits at Laurier and achieve a GPA between 2.00 (D) and 3.99. To clear probation, students must raise the cumulative GPA to at least 4.00 (C-) by the end of the probationary period. A student who fails to clear probation after 4.0 credit attempts will be permitted one additional term to meet requirements; if they still do not meet requirements they will be required to withdraw. While on probation, students in the Faculty of Arts, Faculty of Human & Social Sciences, Faculty of Liberal Arts, and Faculty of Science are limited to a maximum of 2.0 credits per term and may not cross-register at the University of Waterloo or attend another university on a Letter of Permission. Progression and Graduation Requirements: Honours Degree Programs For honours degree programs offered by the Faculty of Arts, Faculty of Liberal Arts, Faculty of Human and Social Sciences, the Economics program in the Lazaridis School of Business and Economics, and Martin Luther University College, students progress year to year if they achieve a GPA of 4.00 (C-) overall. Faculty of Arts honours students also require a minimum major GPA of 5.00 to proceed to year 4 in the major. To graduate with"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_program_s1154_d3156_p7254_y92::chunk0",
+        "wlu_section_s1151_ss4558_y92::chunk1",
+        "wlu_section_s1153_ss4573_y92::chunk1",
+        "wlu_section_s1151_ss4558_y92::chunk1",
+        "wlu_section_s1153_ss4573_y92::chunk1"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 0,
+      "hit_rate_at_k": 0,
+      "all_evidence_recall_at_k": 0,
+      "precision_at_k": 0.0,
+      "reciprocal_rank": 0.0,
+      "says_idk": true,
+      "correct_idk_behavior": false,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.46357615894039733,
+      "human_correct": false,
+      "human_supported": true,
+      "human_review_note": "Material contradiction: correctly states that at least 2.0 credits must be earned at Laurier, then says it does not know that number. The factual claims are present in the retrieved passages."
+    },
+    {
+      "id": "q12",
+      "question": "Combining the Faculty Petitions and Senate Student Appeals Committee (SAC) procedures: within how many working days must a Faculty Petitions Committee normally communicate its decision to a student, and on what two grounds will the Senate SAC permit an appeal of a petitions committee decision?",
+      "type": "multi_hop",
+      "reference_answer": "A Faculty Petitions Committee decision will normally be communicated within thirty (30) working days of the petition submission. The Senate SAC will permit an appeal only on the grounds of (a) new evidence not available or provided to the committee through no fault of the student, or (b) evidence of a serious procedural error in the handling of the petition which was prejudicial to the student.",
+      "gold_chunk_ids": [
+        "wlu_ug_cal_2025_2026_faculty_petitions::chunk1",
+        "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk1"
+      ],
+      "system_answer": "A Faculty Petitions Committee normally communicates its decision to a student within 30 working days of their petition submission ([wlu_ug_cal_2025_2026_faculty_petitions::chunk1]).\n\nThe Senate SAC permits an appeal of a petitions committee decision on the grounds of (a) new evidence not available or provided to the committee through no fault of the student, or (b) evidence of a serious procedural error in the handling of the petition which was prejudicial to the student ([wlu_ug_cal_2025_2026_senate_sac_procedures::chunk2]).",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk0",
+        "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk2",
+        "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk1",
+        "wlu_ug_cal_2025_2026_faculty_petitions::chunk1",
+        "wlu_ug_cal_2025_2026_grades::chunk4"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk0",
+          "title": "Senate Student Appeals Committee Procedures for Considering Student Appeals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3830&ss=4582&y=92",
+          "text": "Senate Student Appeals Committee Procedures for Considering Student Appeals The Senate has delegated to the Senate Student Appeals Committee (SAC) the authority to act for Senate in hearing appeals from students with regard to faculty council and petitions committee decisions relating to applications and examinations. Initiating an Appeal A student may appeal to the Senate SAC a Faculty Petitions Committee decision relating to the student's academic standing, including grades, assessments, and applications for consideration under a University policy or process. The Senate SAC will not accept an appeal unless the student has exhausted all review and appeal procedures at the faculty level. For academic misconduct: first offense findings and penalties are appealable to the relevant Faculty Petitions Committee and such decisions are final. Second (and subsequent) offense findings and penalties are appealable to the Senate SAC and such decisions are final. Appeals of a Faculty Petitions Committee decision to the Senate SAC are not a rehearing of the same matter and facts, and will be permitted only on the grounds of (a) new evidence not available or provided to the committee through no fault of the student, or (b) evidence of a serious procedural error in the handling of the"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk2",
+          "title": "Senate Student Appeals Committee Procedures for Considering Student Appeals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3830&ss=4582&y=92",
+          "text": "SAC will make a decision within fifteen (15) business days from the date of the oral hearing. The decision on grounds will be made within twenty (20) business days from the date of the appeal submission. Senate SAC Decision The Senate SAC's decisions will be made in camera and the appellant and respondent informed of the decision in writing with reasons within five (5) business days of deciding the appeal. The Senate SAC has the power to refer back to the faculty petitions committee, deny the appeal, uphold all or part of the appeal, or dismiss the appeal. There is no appeal beyond the Senate SAC and its decision shall be final."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk1",
+          "title": "Senate Student Appeals Committee Procedures for Considering Student Appeals",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3830&ss=4582&y=92",
+          "text": "and facts, and will be permitted only on the grounds of (a) new evidence not available or provided to the committee through no fault of the student, or (b) evidence of a serious procedural error in the handling of the petition which was prejudicial to the student. Filing an Appeal Appeals to the Senate SAC must be submitted to the office of the Provost and Vice-President: Academic within twenty (20) business days of the date the student receives the decision being appealed, with the exception of academic misconduct appeals, which must be submitted within ten (10) business days. The Senate SAC reserves the right to waive this deadline in its discretion in special circumstances. Procedures for Senate SAC to Determine Grounds and Make a Decision If neither party has requested an oral hearing, Senate SAC will make a decision on the appeal within fifteen (15) business days from the date of deciding the grounds. If an oral hearing occurs, Senate SAC will make a decision within fifteen (15) business days from the date of the oral hearing. The decision on grounds will be made within twenty (20) business days from the date of the appeal submission. Senate SAC Decision The"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_faculty_petitions::chunk1",
+          "title": "Faculty Petitions",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3829&ss=4582&y=92",
+          "text": "working days of receiving the Final Notice of Penalty document. A Faculty Petitions Committee may waive submission deadlines at its discretion in special circumstances, provided the student submits supporting rationale and documentation. With the exception of the regulations pertaining to Grade Appeals, no petition or appeal may be commenced where the student has graduated from the program to which the petition or appeal relates. Petition Committee Decisions A petition will be decided on and the decision will be communicated to the student within thirty (30) working days of their petition submission, provided all documentation and information required from the student are submitted with the petition. The student will receive the petition decision and its rationale in writing through an email to their Laurier student email account. The Petitions Committee may delegate decision-making authority to an appropriate academic or administrative representative. The Petitions Committee and delegated authority reserves the right to make a different decision from what the student has requested if it determines that an alternative decision is more appropriate. Appealing a Petition Decision A decision of an individual who was delegated decision-making authority by the faculty petitions committee may be appealed to the petitions committee. A decision of a"
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_grades::chunk4",
+          "title": "Grades",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3826&ss=4581&y=92",
+          "text": "participation marks, and peer evaluations). The chair will identify a faculty member in the same department with disciplinary expertise to review the student's work, and will notify the student of the outcome in writing within 20 business days of receiving the request. The chair's decision cannot be reconsidered at Step 2. Step 3: Petitions Committee. The student may submit a petition to the faculty offering the course no later than 10 business days after receiving the chair's decision. A grade appeal fee will be applied to the student's account if the faculty petitions committee denies the petition. Step 4: Senate Student Appeals Committee. If a student wishes to appeal the decision of the Faculty Petitions Committee, they must submit their appeal within 10 business days of receiving that decision. If the Senate Student Appeals Committee rules in the student's favor, the grade appeal fee applied by the Petitions Committee will be refunded; if the appeal is denied, an additional grade appeal fee will be applied. Grade Submission Undergraduate course final grades must be submitted no later than the end of the first business day which falls at least 7 calendar days after the writing of the final examination. Where no"
+        }
+      ],
+      "cited_chunk_ids": [
+        "wlu_ug_cal_2025_2026_faculty_petitions::chunk1",
+        "wlu_ug_cal_2025_2026_senate_sac_procedures::chunk2"
+      ],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": 1,
+      "precision_at_k": 0.4,
+      "reciprocal_rank": 0.3333333333333333,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": 1.0,
+      "token_f1_vs_reference": 0.7581699346405228,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Correctly answers all three requested details and is supported."
+    },
+    {
+      "id": "q13",
+      "question": "What is the per-credit domestic tuition fee for the Bachelor of Business Administration program in the 2025/2026 academic year at Laurier?",
+      "type": "unanswerable",
+      "reference_answer": "I don't know / not covered by this corpus.",
+      "gold_chunk_ids": [],
+      "system_answer": "I don't know. The context does not provide information on the per-credit domestic tuition fee for the Bachelor of Business Administration program in the 2025/2026 academic year at Laurier.",
+      "retrieved_chunk_ids": [
+        "wlu_section_s1157_ss4591_sp3843_y92::chunk0",
+        "wlu_section_s1157_ss4593_sp3853_y92::chunk0",
+        "wlu_department_s1154_d3157_y92::chunk1",
+        "wlu_section_s1157_ss4592_y92::chunk0",
+        "wlu_section_s1167_ss4630_y92::chunk1"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_section_s1157_ss4591_sp3843_y92::chunk0",
+          "title": "Jay Treaty",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&sp=3843&ss=4591&y=92",
+          "text": "Jay Treaty Wilfrid Laurier University honours the Jay Treaty 1794 by offering Enrolled Tribal Members of a federally recognized American Indian Tribe from continental United States domestic tuition rates. To qualify, students will complete the required verification of Indigenous identity as outlined by the Office of Indigenous Initiatives. Eligible students must be in a degree-seeking program . Domestic tuition rate will be applied as of the term of confirmation and will not be applied retroactively. Eligible students will retain domestic tuition rates for the duration of their studies at Laurier."
+        },
+        {
+          "chunk_id": "wlu_section_s1157_ss4593_sp3853_y92::chunk0",
+          "title": "Tuition/Incidental/Miscellaneous Fees",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&sp=3853&ss=4593&y=92",
+          "text": "Tuition/Incidental/Miscellaneous Fees Incidental and miscellaneous fees are not refundable after the final date to add courses each term . Students dropping courses or withdrawing from Wilfrid Laurier University are required to drop the course(s) on LORIS and notify Enrolment Services, in writing, if withdrawing completely from the term. The effective dates for course drops or withdrawals from the university will be the date the course(s) are dropped on LORIS. The portion of applicable tuition and/or fee adjustment is determined by the drop/withdrawal date. Tuition fees are adjusted on a term basis at the per-course rate in accordance with the Cancellation/Drop/Withdrawal Schedule of Fee Charges. When dropping a course, be aware of the deadline dates in which a fee penalty is charged. The impact of the fee adjustment may not create a credit on your financial account. Non-payment of fees does not constitute a withdrawal."
+        },
+        {
+          "chunk_id": "wlu_department_s1154_d3157_y92::chunk1",
+          "title": "Business and Economics",
+          "url": "https://academic-calendar.wlu.ca/department.php?cal=1&d=3157&s=1154&y=92",
+          "text": "to the quality and flexibility of all graduates at the school. Department Information on this page Lazaridis School of Business and Economics Lazaridis School of Business and Economics The Lazaridis School offers several single and double degree programs at the Waterloo Campus and the Bachelor of Business Technology Management at the Brantford Campus. The Department of Business offers a four- year Honours Bachelor of Business Administration (BBA) program leading to careers in accounting (CPA), finance, marketing, operations and supply chain management and human resources, to name just a few. Concentrations are available with the BBA program in ten areas of study: accounting, brand communication & management, business & sustainability, entrepreneurship, finance, human resource management, insurance and risk management, international business, marketing, and supply chain management. There are four unique double degree honours programs available in combination with Business Administration. At Laurier, students can graduate with a BBA and a degree in Computer Science (BBA/BSc), or Financial Mathematics (BBA/BA). Students can also combine the BBA with one of two degree from the University of Waterloo's Honours Bachelor of Mathematics or the Honours Bachelor of Computer Science program. These double degree programs offer a unique educational experience for students in the field"
+        },
+        {
+          "chunk_id": "wlu_section_s1157_ss4592_y92::chunk0",
+          "title": "Schedule of Tuition Fee Charges for Cancellation/Drop and Withdrawal",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&ss=4592&y=92",
+          "text": "Schedule of Tuition Fee Charges for Cancellation/Drop and Withdrawal For a complete listing of fees, refer to Fees and Refund of Fees for complete refund regulations. For a complete list of deadline dates, refer to the Academic Dates . Important Definitions: Cancellation: Cancelling registration before the academic term has begun. Drop: Dropping a course(s) but remain registered in other(s) after the academic term has begun. Withdraw: Withdrawing from all courses after the academic term has begun. Course Rate: Equivalent to the cost of 1.0 credit as approved by the Board of Governors fee schedule. Tuition Charges for Dropped/Withdrawn Courses: All tuition charges for dropped/withdrawn courses are calculated based on the Course Rate . The Course Rate for any term is equivalent to the cost of 1.0 credits as approved by the Board of Governors (refer to Fees section). Note: full-time student tuition is capped at a maximum fee. Refer to the appropriate fee chart in the Fees section. Charges are calculated based on Course Weight multiplied by the Course Rate, to the maximum. Time Period (Refer to Academic Dates for a complete list of deadline dates, subject to change) Fee Charge for Dropping Course(s) but Remaining Registered in Other Courses"
+        },
+        {
+          "chunk_id": "wlu_section_s1167_ss4630_y92::chunk1",
+          "title": "Classification of Students",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1167&ss=4630&y=92",
+          "text": "such a student will be at the discretion of the department and the instructor. The tuition fee is usually one-half of the regular course fee. (Consult the Financial Services chapter.) Full-time student : is registered in 2.0 or more credits per term (four or more 0.5-credit courses). Junior student : a student who is classified as Year 1. Part-time student : is registered in 1.75 or less credits per term (or three or less 0.5-credit courses). Post-degree student: has completed a degree and is not currently enrolled in a program leading to a credential. This includes students applying for sequential degrees. Registered student : has registered in courses either via LORIS or submitted the appropriate forms to the Office of enrolment Services and is subsequently duly approved and processed. A registered student is responsible for fees that arise from registration, and may be deregistered if appropriate fee arrangements are not made. Regular student : has been admitted to the university without condition and is proceeding toward a degree or diploma. Senior citizen : is any person 60 years of age or older (Canadian citizen or international status) before the first day of classes of a term. Seniors are exempt from"
+        }
+      ],
+      "cited_chunk_ids": [],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": null,
+      "hit_rate_at_k": null,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": null,
+      "reciprocal_rank": null,
+      "says_idk": true,
+      "correct_idk_behavior": true,
+      "citation_validity": null,
+      "token_f1_vs_reference": 0.24390243902439024,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Appropriate abstention for an unanswerable question."
+    },
+    {
+      "id": "q14",
+      "question": "Who is the current Dean of the Faculty of Music at Wilfrid Laurier University?",
+      "type": "unanswerable",
+      "reference_answer": "I don't know / not covered by this corpus.",
+      "gold_chunk_ids": [],
+      "system_answer": "I don't know.",
+      "retrieved_chunk_ids": [
+        "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+        "wlu_ug_cal_2025_2026_principal_rules::chunk0",
+        "wlu_program_s1155_d3163_p7361_y92::chunk5",
+        "wlu_section_s1155_ss4577_sp3802_y92::chunk0",
+        "wlu_section_s1167_ss4634_y92::chunk3"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_principal_rules::chunk1",
+          "title": "Principal Rules",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3824&ss=4581&y=92",
+          "text": "program, dean or associate dean/assistant dean of the faculty), the student is bound by the requirements of the program as they exist at the time they enter the program. Students who are required to transfer from honours to general, may meet the academic regulations in effect for the general program without designation at the time of transfer or those in effect at the time of initial registration in the honours program. If the student is not registered in any Wilfrid Laurier University course for a period of 18 or more consecutive months, the academic regulations in effect at the time of re-entry to the academic program shall apply. Students may not hold a minor in a field in which they have an honours major or option."
+        },
+        {
+          "chunk_id": "wlu_ug_cal_2025_2026_principal_rules::chunk0",
+          "title": "Principal Rules",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1156&sp=3824&ss=4581&y=92",
+          "text": "Principal Rules The academic regulations include the requirements which must be fulfilled in order to graduate with a given degree, as well as any general rules which structure the academic experience of the student. Such rules pertain to standards and procedures used in determining academic standing and progression, methods of evaluation, registration in courses, and overall conduct of the student. For non-degree students, the academic regulations for the general-level degree programs will apply except where additional requirements are specified. The academic regulations governing a student's program shall be those in effect at the time of initial registration at Wilfrid Laurier University, except that when academic regulations are changed prior to the completion of the academic program, the student may choose to have the new set of regulations apply. Exceptions to this rule are detailed below: Where a student requests a change in program, and the change is authorized by an official of the university (chair/undergraduate advisor of department of the program, dean or associate dean/assistant dean of the faculty), the student is bound by the requirements of the program as they exist at the time they enter the program. Students who are required to transfer from honours to general, may"
+        },
+        {
+          "chunk_id": "wlu_program_s1155_d3163_p7361_y92::chunk5",
+          "title": "Bachelor of Music Therapy",
+          "url": "https://academic-calendar.wlu.ca/program.php?cal=1&d=3163&p=7361&s=1155&y=92",
+          "text": "of 'unsatisfactory' in any Year 3 or Year 4 practicum, the student will not be permitted to continue in the program. If, at the advice of the music therapy faculty, a student in this situation is allowed to continue in the program, the student must complete an extra practicum with a grade of 'Satisfactory'. Non-music minor: students may, in consultation with the department concerned, elect to organize their nonmusic electives to meet the requirements for a minor. Psychology courses required in the music therapy program may be counted towards the minor in psychology. (Refer to regulations governing MINORS in the FACULTY OF ARTS, Faculty of Education, FACULTY OF SCIENCE, SCHOOL OF BUSINESS AND ECONOMICS - ECONOMICS DEPARTME NT and MARTIN LUTHER UNIVERSITY COLLEGE.) For students with prior university education, admission will be based on transcripts, an audition and an interview; the number of transfer credits will be determined by the faculty. A minimum of 10.0 credits must be completed at Wilfrid Laurier University. Failure to obtain the required standards in any year of the program will necessitate withdrawal from the program. Top"
+        },
+        {
+          "chunk_id": "wlu_section_s1155_ss4577_sp3802_y92::chunk0",
+          "title": "Validating Examinations",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1155&sp=3802&ss=4577&y=92",
+          "text": "Validating Examinations Students admitted to the Faculty of Music with unusually extensive training in performance, music history, and/or music theory, but without corresponding university credits, may earn credit for certain courses in these areas through satisfactory completion of validating examinations. The examinations should be completed within one year of the date of admission to Laurier. Students will not receive grades for courses for which credit is earned by validating examination. Students will not receive credit for validating examinations until they have completed a course at this university. To write a validating examination, students must receive permission from the dean and apply to the Office of Enrolment Services. A non-refundable fee is charged. Faculty of Music Policy Website"
+        },
+        {
+          "chunk_id": "wlu_section_s1167_ss4634_y92::chunk3",
+          "title": "Academic Programs at Laurier",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1167&ss=4634&y=92",
+          "text": "College of Applied Arts and Technology (BA/Diploma-Certificate). Review the faculty chapters for information on these degrees and certificate/diploma programs. Students are urged to consult the course descriptions contained in each faculty's chapter for required courses and electives, and should note prerequisites. Course Description Definitions and the complete Glossary of university terms appear on the left-hand navigation bar. Laurier has arranged exchange programs in countries around the world. Consult the Laurier International website for extensive program details. Through the Faculty of Graduate Studies , the university offers doctoral and master's degrees. The online Graduate Studies Calendar is available from the Graduate Studies website . The Undergraduate Admissions chapter provides specifics regarding the application process for qualified applicants to a wide spectrum of undergraduate programs at Laurier. Student Awards outlines numerous options for financial support at Laurier. Current and detailed information is available directly from the Student Awards Office or website. Financial Services categorizes the tuition fee details and procedures. University-wide academic regulations , course registration and progression requirements are contained within the University Undergraduate Regulations chapter and concern all undergraduate students. The academic regulations governing a student's program are those in effect at the time of initial registration at Wilfrid Laurier"
+        }
+      ],
+      "cited_chunk_ids": [],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": null,
+      "hit_rate_at_k": null,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": null,
+      "reciprocal_rank": null,
+      "says_idk": true,
+      "correct_idk_behavior": true,
+      "citation_validity": null,
+      "token_f1_vs_reference": 0.6153846153846153,
+      "human_correct": true,
+      "human_supported": true,
+      "human_review_note": "Appropriate abstention for an unanswerable question."
+    },
+    {
+      "id": "q15",
+      "question": "What are the application deadlines for full-time and part-time OSAP at Laurier?",
+      "type": "factoid",
+      "reference_answer": "Full-time OSAP applications and supporting documents are due 60 days before the study period end date, while part-time OSAP applications and supporting documents are due 40 days before the study period end date.",
+      "gold_chunk_ids": [
+        "wlu_section_s1157_ss4591_sp3846_y92::chunk0"
+      ],
+      "system_answer": "To apply for OSAP financial aid for the Fall 2025 term at Laurier, students must submit their application and required supporting documentation online or to Service Laurier by the following dates: \n\n* Full-time OSAP: 60 days prior to your study period end date \n* Part-time OSAP: 40 days prior to your study period end date",
+      "retrieved_chunk_ids": [
+        "wlu_section_s1157_ss4593_y92::chunk0",
+        "wlu_section_s1157_ss4591_sp3846_y92::chunk0",
+        "wlu_section_s1160_ss4601_y92::chunk0",
+        "wlu_section_s1151_ss4554_y92::chunk24",
+        "wlu_section_s1151_ss4554_y92::chunk62"
+      ],
+      "retrieved_chunk_texts": [
+        {
+          "chunk_id": "wlu_section_s1157_ss4593_y92::chunk0",
+          "title": "Refund of Fees",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&ss=4593&y=92",
+          "text": "Refund of Fees Credit balances in student accounts, which result from awards, adjustments, and/or withdrawals during a term , will be held for application towards the next term's fees, unless the student submits a request for a refund through LORIS. Financial Aid/OSAP Applicants: Refunds of credits resulting from OSAP/Loans are subject to approval by the Financial Aid Office and may be returned to the National Student Loans Centre in the event of identified over-payments. International Students: Credits resulting from international payments are required to remain on the student account for application towards the next term's fees and are not eligible for any domestic refunding. Refund processing dates and other policies and procedures can be found on the Refunding webpage ."
+        },
+        {
+          "chunk_id": "wlu_section_s1157_ss4591_sp3846_y92::chunk0",
+          "title": "OSAP Students",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1157&sp=3846&ss=4591&y=92",
+          "text": "OSAP Students Submit online OSAP application and all required supporting documentation online, or to Service Laurier by the following dates: Deadlines to apply for OSAP: Full-time OSAP: 60 days prior to your study period end date Part-time OSAP: 40 days prior to your study period end date Please note, we strongly encourage students to submit your applications and all required documents at least two months before the start of term to allow time for processing and to give the best chance of your funding being eligible for release at the start of classes. More Information Is available online: students.wlu.ca/OSAP OSAP will be sent directly to Laurier and you will be required to pay any outstanding term fees by the due date specified on the invoice. If you do not pay fees by the due date on your invoice, you will also be responsible for late fees applied to your account."
+        },
+        {
+          "chunk_id": "wlu_section_s1160_ss4601_y92::chunk0",
+          "title": "Application Deadlines & Types",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1160&ss=4601&y=92",
+          "text": "Application Deadlines & Types The university reserves the right to close admission to any program once the application deadline passes. Applicants are advised to apply and submit the required documentation as soon as possible. Laurier's primary entry term is fall. Programs may open for winter or spring admission at the discretion of the university. If programs open for winter or spring admission, program availability, application instructions and admission deadlines will be made available in the Admissions Toolkit prior to the entry term All applicants to Laurier must using one of the following applications: The Ontario Universities Application Centre (OUAC) undergraduate application for all full-time and part-time programs. Applicants only interested in applying to Laurier for part-time studies can use the Part-time application found on Lauriers website. International applicants interested in applying to Laurier for the winter term can use the Winter application found on Lauriers website."
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4554_y92::chunk24",
+          "title": "Co-operative Education",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4554&y=92",
+          "text": "GPA or in their credit count for degree completion. Application Procedure Students apply to the Film Studies Co-op program at the beginning of their second year. The deadline for applying for admission is the date stipulated on the Laurier website. Students on study permits may apply to co-op programs at Laurier. Enrolment in co-op is limited, and the admission process is competitive. Application procedure includes: i. completion of an online application, ii. full-time registration in the Honours BA Film Studies program, iii. submission of a résumé, iv. an admission interview. In order to qualify for an admission interview, applicants must obtain a minimum GPA of 7.00 overall as of the fall of Year 2. Selection of candidates is based on their academic record, performance during the interview, recent work experience, and recent volunteer service and extracurricular activities. The only entry point for the Film Studies co-op is at the beginning of the fall term in second year. Students who have withdrawn or been removed from their academic program are not eligible to continue in co-op, even if they are later reinstated into that program. For further information, contact the Department of Co-operative Education at the address provided in the previous"
+        },
+        {
+          "chunk_id": "wlu_section_s1151_ss4554_y92::chunk62",
+          "title": "Co-operative Education",
+          "url": "https://academic-calendar.wlu.ca/section.php?cal=1&s=1151&ss=4554&y=92",
+          "text": "a students overall GPA or in their credit count for degree completion. Application Procedure Students apply to the Sociology Co-op program at the beginning of their second year. The deadline for applying for admission is the date stipulated on the Laurier website. Students on study permits may apply to co-op programs at Laurier. Enrolment in co-op is limited, and the admission process is competitive. Application procedure includes: i. completion of an online application, ii. full-time registration in the Honours BA Sociology program, iii. submission of a résumé, iv. an admission interview. In order to qualify for an admission interview, applicants must obtain a minimum GPA of 7.00 overall as of the fall of Year 2. Selection of candidates is based on their academic record, performance during the interview, recent work experience, and recent volunteer service and extracurricular activities. The only entry point for the Sociology co-op is at the beginning of the fall term in second year. Students who have withdrawn or been removed from their academic program are not eligible to continue in co-op, even if they are later reinstated into that program. For further information, contact the Department of Co-operative Education at the address provided in the previous"
+        }
+      ],
+      "cited_chunk_ids": [],
+      "llm_backend": "ollama",
+      "is_real_llm": true,
+      "recall_at_k": 1,
+      "hit_rate_at_k": 1,
+      "all_evidence_recall_at_k": null,
+      "precision_at_k": 0.2,
+      "reciprocal_rank": 0.5,
+      "says_idk": false,
+      "correct_idk_behavior": true,
+      "citation_validity": null,
+      "token_f1_vs_reference": 0.488888888888889,
+      "human_correct": true,
+      "human_supported": false,
+      "human_review_note": "The answer correctly gives both OSAP deadlines. Support is marked false because the answer adds that the deadlines are for the Fall 2025 term, which is not stated in the retrieved chunks. The answer contains no full inline citation."
+    }
+  ]
+}

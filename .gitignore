@@ -1,0 +1,16 @@
+﻿.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.egg-info/
+
+# Generated indexes
+indices/*
+!indices/.gitkeep
+
+# Reproduced and temporary results
+results/*_reproduced.json
+results/*_seed_reproduced.json
+*.zip
